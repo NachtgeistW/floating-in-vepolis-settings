@@ -49,3 +49,11 @@
 - 已知材料：`source/stories/情节整理.md`  
 - 禁止默认采用的方案：将素材池条目直接写成已发生主线事件。  
 - 来源路径：`source/stories/情节整理.md`
+
+## Q-007 voiroid 分代术语口径未完全统一
+
+- 问题：公司技术文档中的“第一代 / 第二代”与角色讨论中的“一代机 / 二代机”是否完全同一套口径？  
+- 当前状态：未完全统一。`VRD-ARCH-0047` 写作“自第二代（采用人类原型）以来的通用系统架构”，但 `VRD-ARCH-0052` 又描述“第二代产品相对于 VRD-ARCH-0047 的变更”，角色资料中也使用“1代机 / 二代”指称 IA 家结月缘等机体。  
+- 已知材料：`source/tech/voiroid 仿生人系统设计文档v4-2.md`、`source/tech/voiroid 仿生人系统设计文档·第二代升级补充.md`、`source/characters/voiceroid系角色设定.md`、`source/characters/CeVIO系角色设定.md`、`source/characters/voicepeak系角色设定.md`  
+- 禁止默认采用的方案：把 `VRD-ARCH-0047` 简单称为“voiroid 一代通用架构”；强行把所有“第一代 / 第二代 / 一代机 / 二代机”调和为单一无冲突表。  
+- 来源路径：`source/tech/voiroid 仿生人系统设计文档v4-2.md`、`source/tech/voiroid 仿生人系统设计文档·第二代升级补充.md`、`source/characters/voiceroid系角色设定.md`、`source/characters/CeVIO系角色设定.md`、`source/characters/voicepeak系角色设定.md`

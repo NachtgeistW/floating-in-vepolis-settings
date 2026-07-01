@@ -17,6 +17,8 @@
   来源：`source/world/系列设定.md`
 - IA 与 ONE 属于 ARIA 人，且可通过项圈拟态为地球人类长期生活。  
   来源：`source/world/系列设定.md`、`source/characters/CeVIO系角色设定.md`、`source/stories/争端.md`
+- ARIA 文明线的关键词是：异文明、能量生命、复合通信、项圈拟态、音乐与情感理解、长寿命尺度。不得把 IA / ONE 纳入 voiroid 的 OMNEX / VEDIS / CENSURA 技术体系，也不得引入 source 中不存在的 IA/AI 身份问题。  
+  来源：`source/world/系列设定.md`、`source/characters/CeVIO系角色设定.md`
 
 ## 项圈机制（稳定）
 
@@ -33,6 +35,8 @@
   来源：`source/tech/科技树设定.md`
 - 具身智能已普及，voiroid 为高拟人服务型仿生人产品线。  
   来源：`source/world/系列设定.md`、`source/tech/voiroid 仿生人系统设计文档v4-2.md`
+- voiroid 技术线的关键词是：具身智能、仿生人产业、OMNEX / VEDIS / CENSURA、安全审计、用户权限、情感模拟、AI 意识边界。相关问题不得迁移到 ARIA / IA / ONE 身上。  
+  来源：`source/tech/voiroid 仿生人系统设计文档v4-2.md`、`source/tech/voiroid 仿生人系统设计文档·第二代升级补充.md`
 - 人类尚无可大规模推广的星际旅行技术。  
   来源：`source/world/系列设定.md`
 
@@ -40,7 +44,7 @@
 
 1. **ARIA 人寿命表述冲突**  
    同一段中同时出现“六兆年”与“六百万年”，且后文“能量场最多六百万年”与“六百万年”一致。  
-   处理：当前仅将“六百万年”视作可执行版本，保留冲突待确认。  
+   处理：不在未确认前采用单一版本；涉及具体寿命数值时回查 `OPEN_QUESTIONS.md`。  
    来源：`source/world/系列设定.md`
 
 2. **拟态维持是否必须进食/饮水冲突**  
