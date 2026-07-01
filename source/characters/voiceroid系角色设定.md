@@ -1,6 +1,6 @@
 # voiceroid系角色设定
 
-全员仿生人，系列名为voiroid。
+全员为 voiroid 系列仿生人。
 
 ## 足立零
 

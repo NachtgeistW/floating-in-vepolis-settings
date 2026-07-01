@@ -33,7 +33,7 @@
 
 - 人体冬眠技术在旧文明末期成熟并投入使用；新文明在重建后发现遗存冬眠舱。  
   来源：`source/tech/科技树设定.md`
-- 具身智能已普及，voiroid 为高拟人服务型仿生人产品线。  
+- 具身智能与通用机器人已进入民用与专业代理场景，voiroid 为高端人形通用仿生人产品线。  
   来源：`source/world/系列设定.md`、`source/tech/voiroid 仿生人系统设计文档v4-2.md`
 - voiroid 技术线的关键词是：具身智能、仿生人产业、OMNEX / VEDIS / CENSURA、安全审计、用户权限、情感模拟、AI 意识边界。相关问题不得迁移到 ARIA / IA / ONE 身上。  
   来源：`source/tech/voiroid 仿生人系统设计文档v4-2.md`、`source/tech/voiroid 仿生人系统设计文档·第二代升级补充.md`

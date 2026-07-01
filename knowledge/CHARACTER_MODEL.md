@@ -30,7 +30,7 @@
 
 - IA 家中机体为 **一代结月缘**，且“没有更换二代打算”。  
   来源：`source/characters/CeVIO系角色设定.md`
-- 与 IA 的互动呈现“服务语义”与“关系温度”共存，不通过直白宣言确认关系性质。  
+- 与 IA 的互动呈现“授权任务语义”与“关系温度”共存，不通过直白宣言确认关系性质。  
   来源：`source/stories/《钢穴》.md`、`source/stories/风车与可丽饼.md`、`source/stories/Je te veux.md`
 - 初始化机械话术、情感/应答风格选项、无自我意识声明均有文本依据。  
   来源：`source/characters/CeVIO系角色设定.md`、`source/tech/voiroid 仿生人系统设计文档v4-2.md`

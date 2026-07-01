@@ -5,7 +5,7 @@
 主重心不是宏大事件推进，而是“关系与机制在日常中的可见化”：
 
 - IA 与 ONE：停留理由、价值判断、供给型照料、拟态身体带来的学习。
-- IA 与结月缘：服务语义与亲密现实之间的缝隙。
+- IA 与结月缘：授权任务语义与亲密现实之间的缝隙。
 - voiroid 制度：回收、二代权限、安全审计与服从性提升在日常背景中持续施压。
 
 来源：`source/stories/争端.md`、`source/stories/风车与可丽饼.md`、`source/stories/《钢穴》.md`、`source/world/系列设定.md`、`source/discussions/叙事讨论笔记.md`
@@ -26,7 +26,7 @@
 - 不要把 ONE 写成普通傲娇；ONE 的核心是骑士式保护欲、供给型关心、对 IA 时才泄漏热度。来源：`source/characters/CeVIO系角色设定.md`、`source/discussions/叙事讨论笔记.md`、`source/UE5制作相关/表情参数设定.md`
 - 不要用大段设定说明替代场景动作；机制应通过支付、等待、停顿、目线、选择、失误、卡顿等行为显现。来源：`source/stories/风车与可丽饼.md`、`source/stories/《钢穴》.md`
 - 不要把下层 / 回收制度写成单一反派阴谋；它首先是结构性制度后果。来源：`source/world/系列设定.md`、`source/characters/VOICEVOX系角色设定.md`
-- 不要让结构性黑暗压倒日常温度，除非该场景明确服务主线转折。来源：`source/stories/风车与可丽饼.md`、`source/discussions/叙事讨论笔记.md`
+- 不要让结构性黑暗压倒日常温度，除非该场景明确支撑主线转折。来源：`source/stories/风车与可丽饼.md`、`source/discussions/叙事讨论笔记.md`
 - 不要混淆 ARIA 文明与 voiroid 技术体系；不要把 voiroid 的 AI / 对齐 / 意识问题迁移到 IA / ONE 身上。来源：`source/world/系列设定.md`、`source/characters/CeVIO系角色设定.md`、`source/tech/voiroid 仿生人系统设计文档v4-2.md`
 
 ## 场景功能分类
@@ -43,7 +43,7 @@
 
 - **酒吧段落**：揭示项圈拟态的身体反应、IA 对人类行为的观察与伪装逻辑。来源：`source/stories/酒吧.md`
 - **IA 与结月缘开机对话**：揭示 voiroid 初始化、生物信息记录、感情与应答风格设置、无自我意识标准话术。来源：`source/characters/CeVIO系角色设定.md`、`source/stories/情节整理.md`、`source/tech/voiroid 仿生人系统设计文档v4-2.md`
-- **买结月缘 + 第一顿饭**：揭示无人派送、家庭服务、健康 / 饮食管理与 IA / ONE 对购买 voiroid 意义的分歧。来源：`source/stories/情节整理.md`
+- **买结月缘 + 第一顿饭**：揭示无人派送、家庭协作、健康 / 饮食管理与 IA / ONE 对购买 voiroid 意义的分歧。来源：`source/stories/情节整理.md`
 - **二代机制相关钩子**：TAT、ASV、服从性强化、CENSURA 修正痕迹抑制等应通过世界纹理或制度事件显现。来源：`source/tech/voiroid 仿生人系统设计文档·第二代升级补充.md`、`source/discussions/叙事讨论笔记.md`
 - **双叶凑音冬眠与记忆恢复**：揭示旧文明冬眠技术、复苏副作用与记忆重连机制。来源：`source/tech/科技树设定.md`、`source/characters/CeVIO系角色设定.md`
 

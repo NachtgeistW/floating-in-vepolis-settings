@@ -48,7 +48,7 @@
 
 - 主文件：`source/characters/CeVIO系角色设定.md`
 - 辅助文件：`source/stories/《钢穴》.md`、`source/stories/Je te veux.md`、`source/stories/风车与可丽饼.md`、`source/discussions/叙事讨论笔记.md`
-- 关键内容：IA 家结月缘是一代机；没有更换二代打算；服务行为与关系温度并存；寿命差异带来遗憾。
+- 关键内容：IA 家结月缘是一代机；没有更换二代打算；授权任务行为与关系温度并存；寿命差异带来遗憾。
 - 用途：写 IA / 缘关系时保留双读，不直接宣称觉醒。
 
 ## voiroid 架构
