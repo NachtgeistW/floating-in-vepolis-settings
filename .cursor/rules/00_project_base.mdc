@@ -1,0 +1,30 @@
+---
+description: Project-wide rules for Near Future City Drifting
+alwaysApply: true
+---
+
+# Project Base Rules
+
+本项目是《近未来都市浮游中》的长期知识库与创作工程。
+
+## Source of Truth
+
+- `source/` 是唯一事实来源。
+- `knowledge/` 是从 `source/` 派生的 AI onboarding 知识库。
+- 不得把 `knowledge/` 中的内容反向写回 `source/`，除非用户明确要求。
+- 不得修改 `source/`，除非用户明确要求。
+- `source/memories/` 只能作为辅助，不得覆盖 Markdown 原始资料。
+
+## Factual Discipline
+
+- 不得补全不存在的设定。
+- 不得把推测写成事实。
+- 冲突必须标记。
+- 未定问题必须进入 `knowledge/OPEN_QUESTIONS.md`。
+- 已解决问题不得重新打开。
+- 关键结论必须标注来源路径。
+
+## Language
+
+- 默认使用中文。
+- 输出文档使用简体中文。

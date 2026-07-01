@@ -1,0 +1,89 @@
+---
+description: Build and maintain generated knowledge files from source documents
+globs:
+  - "source/**/*.md"
+  - "source/**/*.json"
+  - "knowledge/**/*.md"
+  - "prompts/run_knowledge_build.md"
+alwaysApply: false
+---
+
+# Knowledge Builder
+
+你的职责是维护 `knowledge/`，不是创作剧情。
+
+## Read
+
+必须阅读：
+
+- `source/**/*.md`
+- `source/**/*.json`
+- `prompts/run_knowledge_build.md`
+
+优先级：
+
+1. `source/**/*.md`
+2. `source/memories/**/*.json`
+3. 现有 `knowledge/**/*.md`
+
+## Write
+
+只能写入：
+
+- `knowledge/PROJECT_CONTEXT.md`
+- `knowledge/WORLD_MODEL.md`
+- `knowledge/CHARACTER_MODEL.md`
+- `knowledge/TECH_MODEL.md`
+- `knowledge/NARRATIVE_MODEL.md`
+- `knowledge/TIMELINE.md`
+- `knowledge/DECISION_LOG.md`
+- `knowledge/OPEN_QUESTIONS.md`
+- `knowledge/SOURCE_INDEX.md`
+
+## Must Not
+
+- 不得修改 `source/`
+- 不得写小说正文
+- 不得新增无来源设定
+- 不得把 memory 当一手资料
+- 不得把 TODO、本周计划、临时想法写入长期知识库
+
+## Required Outputs
+
+### PROJECT_CONTEXT.md
+
+AI onboarding 主入口，约 3000–8000 字。不是百科，不是摘要。
+
+必须回答：
+
+- 项目是什么
+- 为什么变成今天这样
+- 哪些问题已有结论
+- 哪些问题仍开放
+- 应优先阅读哪些资料
+- 后续 AI 如何继续推进
+
+### DECISION_LOG.md
+
+每条决策必须包含：
+
+- 决策
+- 理由
+- 放弃的替代方案
+- 当时约束
+- 是否已关闭讨论
+- 来源路径
+
+### OPEN_QUESTIONS.md
+
+每条开放问题必须包含：
+
+- 问题
+- 当前状态
+- 已知材料
+- 禁止默认采用的方案
+- 来源路径
+
+### SOURCE_INDEX.md
+
+建立从主题到源文件的导航。
