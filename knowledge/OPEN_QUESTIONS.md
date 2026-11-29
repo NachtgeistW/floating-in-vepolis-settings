@@ -57,3 +57,19 @@
 - 已知材料：`source/tech/voiroid 仿生人系统设计文档v4-2.md`、`source/tech/voiroid 仿生人系统设计文档·第二代升级补充.md`、`source/characters/voiceroid系角色设定.md`、`source/characters/CeVIO系角色设定.md`、`source/characters/voicepeak系角色设定.md`  
 - 禁止默认采用的方案：未经确认直接混称 `VRD-ARCH-0047` 为“一代架构”，或自行编造单一代际对照表抹平口径差异。  
 - 来源路径：`source/tech/voiroid 仿生人系统设计文档v4-2.md`、`source/tech/voiroid 仿生人系统设计文档·第二代升级补充.md`、`source/characters/voiceroid系角色设定.md`、`source/characters/CeVIO系角色设定.md`、`source/characters/voicepeak系角色设定.md`
+
+## Q-008 旧文明大型技术事故的具体机制未定
+
+- 问题：导致地球地表极端高温不宜居的旧文明大型技术事故，具体是什么性质的技术事故？  
+- 当前状态：已定大方向为“技术事故为主”且新文明（含统治者与幸存者）均不掌握完整真相，具体机制暂留白待未来讨论。  
+- 已知材料：`source/discussions/20260703_世界观设定讨论.md`  
+- 禁止默认采用的方案：擅自补全成核战争、外星入侵或单一反派毁灭地球。  
+- 来源路径：`source/discussions/20260703_世界观设定讨论.md`
+
+## Q-009 高等文明跨星际协助机制的正式名称与运作细节未定
+
+- 问题：替 IA / ONE 打通地球合法上层身份的高等文明中介机制，正式名称、隶属关系与业务边界是什么？  
+- 当前状态：讨论中仅用“星际外交部驻第三旋臂大使馆”作占位描述，明确不作为正式设定。  
+- 已知材料：`source/discussions/20260703_世界观设定讨论.md`  
+- 禁止默认采用的方案：把“星际外交部驻第三旋臂大使馆”写成正式机构名，或写成地球政府知情并参与的星际外交机构。  
+- 来源路径：`source/discussions/20260703_世界观设定讨论.md`
