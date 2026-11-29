@@ -31,7 +31,7 @@
 - **IA 与 ONE**：IA 因金唱片震撼主动规划并考核来到地球，为理解人类音乐与情感而长期停留；ONE 的核心驱动力始终是 IA，行动偏向“供给型关心”而非“参与型”，不会成为下层“解放者”。来源：`source/characters/CeVIO系角色设定.md`、`source/stories/争端.md`、`source/discussions/叙事讨论笔记.md`、`source/discussions/2026-06-11_恶托邦世界观的三个设计困境.md`
 - **IA 家结月缘**：固定为一代机，不换二代（出于日久生情，IA 不知二代 TAT 后门）；过时的硬件单用户固化反而让她站在二代后门与基线锚定的射程之外。来源：`source/characters/CeVIO系角色设定.md`、`source/discussions/叙事讨论笔记.md`
 - **表演参数**：IA 与 ONE 的表情遵循上下脸对称性镜像法则（IA 默认不对称、对亲近者一致；ONE 默认一致、仅对 IA 泄漏不对称）。来源：`source/ue5/表情参数设定.md`
-- **主舞台与社会日常**：主舞台在 VEPOLIS 的 V 区；上层日常接近高度智能化的现代稳定国家（工资社会 + 身份绑定基础福利），VOCALOID 已随旧文明消失，大众仍偏爱真人 live。来源：`source/discussions/20260703_世界观设定讨论.md`
+- **主舞台与社会日常**：主舞台在 VEPOLIS 的 V 区（带南京、广州式现代科技与老巷古意/人情味混搭气质）；上层日常接近高度智能化的现代稳定国家（工资社会 + 身份绑定基础福利 + 人均寿命 110～120 岁），穿搭偏未来机能风，VOCALOID 已随旧文明消失，大众仍偏爱真人 live，IA 走类似 Yama、Ado 的覆面/遮脸实力派路线。来源：`source/discussions/20260703_世界观设定讨论.md`、`source/discussions/20261129_世界观设定补完_Q16至Q30.md`
 
 ## 5. 相对时间线骨架
 
@@ -44,7 +44,7 @@
 ## 7. 优先阅读路径
 
 1. `source/world/系列设定.md`：ARIA、项圈与早期地球双层设定。
-2. `source/discussions/20260703_世界观设定讨论.md`：企划形态、L1 轨道城、历史断代、人外社会、政经科教文与司法武力体系全貌。
+2. `source/discussions/20260703_世界观设定讨论.md` 与 `source/discussions/20261129_世界观设定补完_Q16至Q30.md`：企划形态、L1 轨道城、历史断代、人外社会、政经科教文、司法武力、服化道、居住食物、医疗生死观与舆论场全貌。
 3. `source/discussions/2026-06-11_恶托邦世界观的三个设计困境.md`：系统性恶托邦、机器人产品栈分层与反起义逻辑。
 4. `source/characters/CeVIO系角色设定.md`、`source/characters/voiceroid系角色设定.md`、`source/characters/VOICEVOX系角色设定.md`、`source/characters/voicepeak系角色设定.md`：角色与型号谱系。
 5. `source/tech/voiroid 仿生人系统设计文档v4-2.md` 与 `source/tech/voiroid 仿生人系统设计文档·第二代升级补充.md`：voiroid 架构与二代增量。

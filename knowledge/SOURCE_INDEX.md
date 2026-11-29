@@ -8,12 +8,12 @@
 - 关键内容：标题音乐起源（COR!S《20XX》、liquid funk、春野系 R&B、Dirty Androids《EYES》、waveform《Cities: Neonlights》）、基调曲歌词及意象对应、音乐 MV + voiceroid 剧场双线形态、外层标签与《底特律：变人》/ 新亚特兰蒂斯参考。
 - 用途：核查项目第一印象、媒介形态与美学参考。
 
-## VEPOLIS 空间位置、政经、科教文与司法武力
+## VEPOLIS 空间位置、政经、科教文、日常生活与司法武力
 
-- 主文件：`source/discussions/20260703_世界观设定讨论.md`、`source/world/系列设定.md`、`source/discussions/2026-06-11_恶托邦世界观的三个设计困境.md`
+- 主文件：`source/discussions/20260703_世界观设定讨论.md`、`source/discussions/20261129_世界观设定补完_Q16至Q30.md`、`source/world/系列设定.md`、`source/discussions/2026-06-11_恶托邦世界观的三个设计困境.md`
 - 辅助文件：`source/characters/VOICEVOX系角色设定.md`、`source/ue5/上下层美术风格与素材选用_v2.md`
-- 关键内容：日地 L1 旋转轨道都市与天象/重力、七区半自治、下层“系统非认证空间”与城市后场美术、政府演变与企业共犯、主/次矛盾、上下层通货与偏见、日常低奇观科技、地表—轨道工业往返航天、文化漂变与大学双考制、VOCALOID 消失、司法分层与轨道城武器管控。
-- 用途：核查 VEPOLIS 宏观世界运行规则与上下层结构。
+- 关键内容：日地 L1 旋转轨道都市与天象/重力、七区半自治与 V 区南京/广州气质、下层“系统非认证空间”与城市后场美术、政府演变与企业共犯、主/次矛盾、上下层通货与偏见、日常低奇观科技与地表—轨道工业往返航天、文化漂变与大学双考制、VOCALOID 消失、司法分层与轨道城武器管控、能力尺度与冥鳴ひまり定位、服化道与 voiroid 微标识、双轨居住与五大标志性地标、混合食材供应链、110～120 岁寿命与医疗/殡葬观、跨区交通与下层离线通讯、舆论焦点与群体态度。
+- 用途：核查 VEPOLIS 宏观世界运行规则、日常纹理与上下层结构。
 
 ## 地球人外社会与异常 AI
 
@@ -38,8 +38,8 @@
 ## IA 与 ONE 动机、性格与表情演出
 
 - 主文件：`source/characters/CeVIO系角色设定.md`、`source/ue5/表情参数设定.md`
-- 辅助文件：`source/stories/争端.md`、`source/stories/酒吧.md`、`source/stories/情节整理.md`、`source/discussions/叙事讨论笔记.md`
-- 关键内容：IA 金唱片动机、歌手融入与理性克制；ONE 追随 IA、骑士式保护欲、供给型关心与对人类距离感；上下脸对称性镜像参数法、morph 上限、ease、眨眼与目线。
+- 辅助文件：`source/stories/争端.md`、`source/stories/酒吧.md`、`source/stories/情节整理.md`、`source/discussions/叙事讨论笔记.md`、`source/discussions/20261129_世界观设定补完_Q16至Q30.md`
+- 关键内容：IA 金唱片动机、覆面/遮脸实力派歌手融入与理性克制；ONE 追随 IA、骑士式保护欲、供给型关心、对人类距离感与战力边界；上下脸对称性镜像参数法、morph 上限、ease、眨眼与目线。
 - 用途：核查主角姐妹的行为逻辑、关系边界与动画/文字演出细节。
 
 ## IA 家结月缘
