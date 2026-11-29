@@ -17,7 +17,7 @@
 - 拟态启动含环境采样、断键、外貌映射、躯体构建、能量流接入与服饰生成，瞬间完成并表现为一道白光。来源：`source/world/系列设定.md`
 - 拟态躯体为真实生物组织，神经与循环系统由 ARIA 人的能量流替代。来源：`source/world/系列设定.md`
 - 损伤修复按轻/中/重度分级：重度损伤需调用本源能量，造成永久性损耗（折寿）。来源：`source/world/系列设定.md`
-- 冲突：拟态维持是否需要进食/饮水存在双口径，见 `knowledge/OPEN_QUESTIONS.md`（Q-002）。来源：`source/world/系列设定.md`、`source/stories/酒吧.md`、`source/stories/青冬的赠文.md`
+- 拟态维持遵循真实生物代谢，日常能量来自进食并会产生饥渴与疲劳；理论上可不进食而燃烧自身能量储备，但非长久之计（早期短篇 `source/stories/酒吧.md`、`source/stories/青冬的赠文.md` 保留原文不改，设定口径以 `source/world/系列设定.md` 为准）。来源：`source/world/系列设定.md`、`source/discussions/20261129_世界观设定补完_Q16至Q30.md`
 
 ## 人体冬眠体系（稳定，2026-11 时间尺度裁定）
 
